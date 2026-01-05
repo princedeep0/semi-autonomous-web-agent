@@ -1,0 +1,4 @@
+Go to Amazon India,
+search for AFCAT exam books,
+analyze ratings and popularity,
+and recommend the best book with reasoning.
